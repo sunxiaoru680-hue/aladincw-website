@@ -10,7 +10,9 @@
 - `cases.html`：成功案例
 - `news.html`：新闻资讯
 - `contact.html`：联系我们
-- `en/`：英文版页面
+- `en/`：旧英文网址的中文迁移兜底，不在 sitemap 内；真实 HTTP 301 由 Nginx 配置。
+- `404.html`：404 页面（实际状态由服务器配置保障）。
+- `deploy/nginx-site-routing.conf` 与 `deploy/nginx-rollout.md`：仅供生产管理员审核的路由修复及回滚说明，不在自动部署范围。
 - `assets/css/styles.css`：全站样式
 - `assets/js/main.js`：移动导航、悬浮客服、表单交互
 - `assets/img/hero-finance-office.png`：原创 Banner 图片
@@ -119,4 +121,5 @@ git push origin main
 ## 后续上线前需要补充
 
 1. 备案号已补充：皖ICP备2026026393号。
-2. 如已完成百度站长平台验证，将验证码填入中文首页 `baidu-site-verification` meta 标签。
+2. 登录百度站长平台确认当前验证方式；仅在取得真实验证码后配置首页 `baidu-site-verification` meta 标签或使用平台提供的验证文件/DNS。不要发布占位值。保留任何真实现有验证文件及记录。
+3. 生产宝塔站点当前未知路径错误回退为首页，按 `deploy/nginx-rollout.md` 单独审核并修复，不由 GitHub Actions 自动更改 Nginx。

@@ -2,5 +2,47 @@
   "buildCommand": null,
   "outputDirectory": ".",
   "cleanUrls": false,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/about.html",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/services.html",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/cases.html",
+      "destination": "/cases.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/news.html",
+      "destination": "/news.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/contact.html",
+      "destination": "/contact.html",
+      "permanent": true
+    }
+  ]
 }
