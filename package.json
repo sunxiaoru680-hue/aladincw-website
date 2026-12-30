@@ -4,6 +4,6 @@
   "private": true,
   "scripts": {
     "build": "node scripts/sync-home-news.mjs && node scripts/build-check.mjs",
-    "test": "node --test scripts/home-news.test.mjs"
+    "test": "node --test scripts/*.test.mjs"
   }
 }
